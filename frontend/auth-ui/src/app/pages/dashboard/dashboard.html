@@ -1,0 +1,13 @@
+<div class="page">
+
+  <!-- Header -->
+  <div class="header">
+    IT 02-3
+  </div>
+
+  <!-- Content -->
+  <div class="content" *ngIf="user">
+    <h2>Welcome User : {{ user.username }}</h2>
+  </div>
+  <button class="login-btn" (click)="logout()">Logout</button>
+</div>

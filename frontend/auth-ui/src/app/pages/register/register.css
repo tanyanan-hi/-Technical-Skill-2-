@@ -1,0 +1,53 @@
+.page {
+  height: 100vh;
+  border: 1px solid black;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  background: #00b050;
+  text-align: center;
+  padding: 10px;
+  font-weight: bold;
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+form {
+  text-align: center;
+}
+
+.row {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+label {
+  width: 130px;
+  text-align: right;
+}
+
+input {
+  width: 220px;
+  padding: 6px;
+  border: 1px solid #999;
+}
+
+button {
+  margin-top: 20px;
+  padding: 8px 30px;
+  border-radius: 8px;
+}
+
+.error {
+  color: red;
+  margin-bottom: 10px;
+}

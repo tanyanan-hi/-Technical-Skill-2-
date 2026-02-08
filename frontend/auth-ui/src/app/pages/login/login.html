@@ -1,0 +1,33 @@
+<div class="page">
+
+  <!-- Header -->
+  <div class="header">
+    IT 02-1
+  </div>
+
+  <!-- Login box -->
+  <div class="login-box">
+    <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+
+      <div class="row">
+        <label>User</label>
+        <input type="text" formControlName="username">
+      </div>
+
+      <div class="row">
+        <label>Password</label>
+        <input type="password" formControlName="password">
+      </div>
+
+      <button type="submit" class="login-btn" [disabled]="loginForm.invalid || loading">
+        ลงชื่อเข้าใช้งาน
+      </button>
+
+      <div class="register-link">
+        <a routerLink="/register">สมัครสมาชิก</a>
+      </div>
+
+    </form>
+  </div>
+
+</div>

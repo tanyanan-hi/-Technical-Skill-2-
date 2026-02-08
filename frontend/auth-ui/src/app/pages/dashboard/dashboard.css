@@ -1,0 +1,37 @@
+.page {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #000;
+}
+
+/* Header */
+.header {
+  background-color: #00b050;
+  color: #000;
+  text-align: center;
+  padding: 10px;
+  font-weight: bold;
+}
+
+/* Content */
+.content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.content h2 {
+  font-weight: normal;
+}
+
+/* Button */
+.login-btn {
+  margin-top: 10px;
+  padding: 6px 20px;
+  border-radius: 6px;
+  border: 1px solid #999;
+  background-color: #e6e6e6;
+  cursor: pointer;
+}
