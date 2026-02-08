@@ -1,0 +1,15 @@
+# Node
+node_modules/
+dist/
+
+# .NET
+bin/
+obj/
+
+# Environment
+.env
+*.user
+*.suo
+
+# OS
+.DS_Store
